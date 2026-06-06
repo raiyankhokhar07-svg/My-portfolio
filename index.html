@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raiyan Khokhar - Portfolio</title>
+    <style>
+        /* Basic styles added to make the provided HTML look structured */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #f4f4f9; 
+            color: #333; 
+        }
+        section { 
+            padding: 2rem; 
+            margin: 1rem auto; 
+            max-width: 800px; 
+        }
+        h1, h2, h3 { color: #222; }
+        .glass { 
+            background: rgba(255, 255, 255, 0.7); 
+            padding: 1.5rem; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05); 
+            margin-bottom: 1rem;
+        }
+        .stats { display: flex; gap: 1rem; text-align: center; justify-content: space-between; }
+        .stats .glass { flex: 1; }
+        .chips span { 
+            background: #e0e0e0; 
+            padding: 0.5rem 1rem; 
+            border-radius: 20px; 
+            margin: 0.3rem; 
+            display: inline-block; 
+            font-size: 0.9rem;
+        }
+        .skill { margin-bottom: 1rem; }
+        .bar { 
+            background: #ccc; 
+            border-radius: 5px; 
+            overflow: hidden; 
+            height: 10px; 
+            margin-top: 5px;
+        }
+        .bar div { background: #007bff; height: 100%; border-radius: 5px;}
+        .gallery { display: flex; gap: 1rem; }
+        .card { flex: 1; }
+        .buttons a { 
+            display: inline-block; 
+            padding: 10px 20px; 
+            background: #007bff; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            margin-right: 10px;
+            margin-top: 10px;
+        }
+        .buttons a:hover { background: #0056b3; }
+        .hero-content { margin-bottom: 2rem; }
+        .hero-image img { max-width: 200px; border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .badge { background: #28a745; color: white; padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.8rem; }
+        footer { text-align: center; padding: 2rem; background: #333; color: white; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader" style="display:none;">
+  <h1>Raiyan khokhar</h1>
+</div>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+
+<!-- Hero -->
+<section class="hero reveal">
+  <div class="hero-content">
+    <span class="badge">Available For Opportunities</span>
+
+    <h1>Building Modern Digital Experiences Through Code & Creativity</h1>
+
+    <h2 id="typing"></h2>
+
+    <p>
+      BCA Student • Web Developer • Software Engineering Student
+    </p>
+
+    <div class="buttons">
+      <a href="#projects">View Projects</a>
+      <a href="#contact">Contact Me</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <!-- Placeholder image source -->
+    <img src="https://via.placeholder.com/200" alt="Raiyan Khokhar">
+  </div>
+</section>
+
+<!-- Counters -->
+<section class="stats reveal">
+  <div class="glass">
+    <h2 class="counter" data-target="3">3</h2>
+    <p>Semesters</p>
+  </div>
+
+  <div class="glass">
+    <h2 class="counter" data-target="1">1</h2>
+    <p>Projects</p>
+  </div>
+
+  <div class="glass">
+    <h2 class="counter" data-target="6">6</h2>
+    <p>Skills</p>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="reveal">
+  <h2>Tools & Technologies</h2>
+
+  <div class="chips">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Java</span>
+    <span>MySQL</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+  </div>
+</section>
+
+<!-- Skill Bars -->
+<section class="reveal">
+  <h2>Technical Proficiency</h2>
+
+  <div class="skill">
+    <span>HTML</span>
+    <div class="bar"><div style="width:95%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>CSS</span>
+    <div class="bar"><div style="width:92%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>Java</span>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>MySQL</span>
+    <div class="bar"><div style="width:88%"></div></div>
+  </div>
+</section>
+
+<!-- Education Timeline -->
+<section class="timeline reveal">
+  <h2>Education</h2>
+
+  <div class="timeline-item glass">
+    <h3>BCA</h3>
+    <p>Kalol Institute of Technology & Research Centre</p>
+    <p>2025 - 2028 (Present)</p>
+  </div>
+</section>
+
+<!-- Experience -->
+<section class="timeline reveal">
+  <h2>Experience</h2>
+
+  <div class="timeline-item glass">
+    <h3>Student Developer</h3>
+    <p>Web Development & Software Engineering Learning Journey</p>
+  </div>
+</section>
+
+<!-- Project Gallery -->
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+
+  <div class="gallery">
+    <div class="glass card">
+      <h3>GradeApp</h3>
+      <p>Student Grade Management Platform</p>
+    </div>
+
+    <div class="glass card">
+      <h3>Coming Soon</h3>
+      <p>Future Projects</p>
+    </div>
+  </div>
+</section>
+
+<!-- Resume -->
+<section class="glass reveal">
+  <h2>Resume</h2>
+  <p>Coming Soon</p>
+</section>
+
+<!-- Instagram -->
+<section class="glass reveal">
+  <h2>Instagram</h2>
+  <a href="https://www.instagram.com/raiyan_khokhar_07">
+    Follow Me
+  </a>
+</section>
+
+<footer>
+  © 2025 Raiyan Khokhar
+</footer>
+
+</body>
+</html>
